@@ -1,0 +1,2 @@
+export declare const routeschema = "\n\ntype response{\n    success:Boolean\n    message:String\n}\n\ntype returntype{\nname:String,\nemail:String\n}\n\ntype Query{\n    getusers:[returntype!]!\n}\n\n\ntype Mutation{\n    adduser(name:String!,email:String!,password:String!):response\n}\n\ntype Subscription{\n    useradded:returntype!\n}\n\n";
+//# sourceMappingURL=routeschema.d.ts.map
